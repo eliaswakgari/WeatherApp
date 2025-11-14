@@ -1,0 +1,18 @@
+export const weatherColors: { [key: string]: string } = {
+  Clear: '#4da6ff',
+  Clouds: '#a6a6a6',
+  Rain: '#4d79ff',
+  Drizzle: '#99ccff',
+  Thunderstorm: '#1a1a1a',
+  Snow: '#e6f7ff',
+  Mist: '#cccccc',
+  Smoke: '#999999',
+  Haze: '#b3b3b3',
+  Dust: '#d9b38c',
+  Fog: '#b3b3b3',
+  Sand: '#e6ccb3',
+  Ash: '#999999',
+  Squall: '#666666',
+  Tornado: '#4d4d4d',
+  Default: '#4da6ff',
+};
